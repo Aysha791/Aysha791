@@ -1,6 +1,4 @@
-<img width="1584" height="396" alt="Data Analyst (4)" src="https://github.com/user-attachments/assets/7b177c90-cc4e-4d4a-8747-794ad4a189d6" />![Data Analyst (3)(<img width="1584" height="396" alt="Data Analyst (4)" src="https://github.com/user-attachments/assets/6f05d7e9-63ab-4eca-accf-a0e39722a01a" />
-)]
-)
+<img width="1584" height="396" alt="Data Analyst (4)" src="https://github.com/user-attachments/assets/7b177c90-cc4e-4d4a-8747-794ad4a189d6" />
 
 
 # 💫 Hi 👋, I'm Aysha Parveen
