@@ -8,11 +8,11 @@ Email Me 👉 ✉️ **ayshaparveen164@outlook.com** For Collaboration/Project o
  
   <img src="https://miro.medium.com/max/1600/1*-IrKt__RJ7RGVllQCqBTjw.gif" alt="miro medium" width="300"/>
 
-- 🔭 **I’m currently working on:** Dim Sale Dashboard             
-- 🌱 **I’m currently learning:** Power BI, SQL         
-- 💬 **Ask me about:** Collaboration, Tech Support
-- 📫 **How to reach me:** ayshaparveen164@gmail,com
-- ⚡ **Fun fact:** I like to think of myself as a data whisperer-I make the numbers confess their secr
+- 🔭 **I’m currently working on:** Physics-Informed Neural Networks (PINNs) for Fractional-Order HIV-TB Co-infection dynamics & Benchmarking against Fractional Adams-Bashforth- Moulton Solvers          
+- 🌱 **I’m currently learning:** Adaptive PINN loss-weighting schemes, domain decomposition, and parallel scientific computing in PyTorch        
+- 💬 **Ask me about:** Fractional Calculus, PINNs, Epidemiological modeling, Numerical PDE solvers, Numerical ODE solvers
+- 📫 **How to reach me:** ayshaparveen164@outlook,com
+- ⚡ **Fun fact:** I love turning stiff fractional differential equations and messy datasets Physics-aware neural models that actually respect conservation laws.
  
  ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Aysha Parveen) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Aysha Parveen) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/Aysha Parveen) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/Aysha Parveen) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayshaparveen164@gmail.com) 
