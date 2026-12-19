@@ -1,10 +1,12 @@
-![Data Analyst (3)](https://github.com/user-attachments/assets/95332893-aea5-4363-86d0-28fbb2de30d1)
+<img width="1584" height="396" alt="Data Analyst (4)" src="https://github.com/user-attachments/assets/7b177c90-cc4e-4d4a-8747-794ad4a189d6" />![Data Analyst (3)(<img width="1584" height="396" alt="Data Analyst (4)" src="https://github.com/user-attachments/assets/6f05d7e9-63ab-4eca-accf-a0e39722a01a" />
+)]
+)
 
 
 # 💫 Hi 👋, I'm Aysha Parveen
-**Data Analyst || Excel Expert || Power BI**
+**Physics-Informed Neural Networks || Scientific Machine Learning || Computational Mathematics **
 
-Email Me 👉 ✉️ **ayshaparveen164@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **ayshaparveen164@outlook.com** For Collaboration/Project or Anything Else. 😊😊
  
   <img src="https://miro.medium.com/max/1600/1*-IrKt__RJ7RGVllQCqBTjw.gif" alt="miro medium" width="300"/>
 
